@@ -1,1 +1,2 @@
 Notes for factory-forge-test-2.
+Second line, for issue 1.
